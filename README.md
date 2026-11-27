@@ -20,9 +20,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arch,linux,neovim,c,cpp,py,lua,rust,bash,git,cmake,blender&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arch,linux,neovim,c,cpp,py,lua,rust,bash,git,cmake,blender&theme=light" />
-    <img src="https://skillicons.dev/icons?i=arch,linux,neovim,c,cpp,py,lua,rust,bash,git,cmake,blender&theme=dark" alt="Toolbox" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Clua%2Crust%2Cbash%2Cgit%2Ccmake%2Cblender&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Clua%2Crust%2Cbash%2Cgit%2Ccmake%2Cblender&theme=light" />
+    <img src="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Clua%2Crust%2Cbash%2Cgit%2Ccmake%2Cblender&theme=dark" alt="Toolbox" />
   </picture>
 </p>
 
