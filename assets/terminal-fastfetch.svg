@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="410" viewBox="0 0 880 410" fill="none" role="img" aria-label="DDG667 Tokyo Night Fastfetch Terminal">
+  <defs>
+    <linearGradient id="arch-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ece6a"/>
+      <stop offset="28%" stop-color="#7dcfff"/>
+      <stop offset="56%" stop-color="#7aa2f7"/>
+      <stop offset="80%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#f7768e"/>
+    </linearGradient>
+
+    <linearGradient id="rule-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#f7768e"/>
+    </linearGradient>
+
+    <linearGradient id="vdiv-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#7aa2f7" stop-opacity="0.55"/>
+      <stop offset="80%" stop-color="#bb9af7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f7768e" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="arch-glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="win-clip">
+      <rect x="2" y="2" width="876" height="406" rx="12"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .titlebar-text {
+        font-size: 12px;
+        fill: #787c99;
+        letter-spacing: 0.3px;
+      }
+      .prompt-arrow {
+        font-size: 13.5px;
+        font-weight: 700;
+        fill: #bb9af7;
+      }
+      .prompt-cmd {
+        font-size: 13px;
+        fill: #c0caf5;
+      }
+      .hdr-diamond {
+        font-size: 14px;
+        fill: #e0af68;
+      }
+      .hdr-user {
+        font-size: 14px;
+        font-weight: 700;
+        fill: #bb9af7;
+      }
+      .hdr-at {
+        font-size: 14px;
+        fill: #565f89;
+      }
+      .hdr-host {
+        font-size: 14px;
+        font-weight: 700;
+        fill: #7dcfff;
+      }
+      .kv-key {
+        font-size: 12.5px;
+        font-weight: 600;
+      }
+      .kv-sep {
+        font-size: 12.5px;
+        fill: #565f89;
+      }
+      .kv-val {
+        font-size: 12.5px;
+        fill: #c0caf5;
+      }
+      .caption {
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        fill: #565f89;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor {
+        animation: blink 1.1s infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer window background & border -->
+  <rect x="2" y="2" width="876" height="406" rx="12" fill="#1a1b26" stroke="#414868" stroke-width="1.5"/>
+
+  <!-- Clipped top titlebar -->
+  <g clip-path="url(#win-clip)">
+    <rect x="2" y="2" width="876" height="36" fill="#16161e"/>
+    <line x1="2" y1="38" x2="878" y2="38" stroke="#292e42" stroke-width="1"/>
+  </g>
+
+  <!-- Window controls -->
+  <circle cx="24" cy="20" r="5.5" fill="#f7768e"/>
+  <circle cx="44" cy="20" r="5.5" fill="#e0af68"/>
+  <circle cx="64" cy="20" r="5.5" fill="#9ece6a"/>
+  <text x="440" y="24" text-anchor="middle" class="mono titlebar-text">alacritty — CPlus@CPlusArch: ~</text>
+
+  <!-- Terminal command prompt -->
+  <text x="28" y="64" class="mono prompt-arrow">❯</text>
+  <text x="45" y="64" class="mono prompt-cmd">fastfetch --profile github</text>
+  <rect x="256" y="52" width="7.5" height="14" rx="1" fill="#7aa2f7" class="cursor"/>
+
+  <!-- Left panel: Arch Linux gradient vector logo -->
+  <g filter="url(#arch-glow)" transform="translate(54, 114) scale(0.68)">
+    <path d="m127.98 12.07c-10.316 25.309-16.543 41.855-28.031 66.41 7.043 7.4609 15.691 16.156 29.734 25.977-15.098-6.207-25.395-12.445-33.094-18.918-14.703 30.68-37.742 74.391-84.492 158.39 36.746-21.219 65.23-34.293 91.773-39.289-1.1406-4.8945-1.7852-10.195-1.7422-15.734l0.042969-1.1719c0.58203-23.551 12.828-41.645 27.336-40.418 14.508 1.2266 25.781 21.316 25.199 44.867-0.10938 4.4219-0.60938 8.6914-1.4805 12.641 26.258 5.1328 54.438 18.18 90.684 39.105-7.1484-13.156-13.527-25.016-19.621-36.316-9.5938-7.4336-19.605-17.117-40.023-27.594 14.035 3.6406 24.082 7.8516 31.914 12.555-61.941-115.32-66.957-130.66-88.199-180.5z" fill="url(#arch-grad)" fill-rule="evenodd"/>
+  </g>
+  <text x="141" y="324" text-anchor="middle" class="mono caption">ARCH × TOKYO NIGHT</text>
+
+  <!-- Vertical divider -->
+  <rect x="268" y="86" width="1.2" height="292" fill="url(#vdiv-grad)"/>
+
+  <!-- Right panel: Title & top gradient rule -->
+  <text x="296" y="100" class="mono">
+    <tspan class="hdr-diamond">◆ </tspan>
+    <tspan class="hdr-user">DDG667</tspan>
+    <tspan class="hdr-at"> @ </tspan>
+    <tspan class="hdr-host">CPlusArch</tspan>
+  </text>
+  <rect x="296" y="112" width="552" height="1.5" rx="0.75" fill="url(#rule-grad)"/>
+
+  <!-- System & profile spec rows -->
+  <text x="296" y="136" class="mono kv-key" fill="#7dcfff">OS</text>
+  <text x="376" y="136" class="mono kv-sep">:</text>
+  <text x="392" y="136" class="mono kv-val">Arch Linux (CachyOS Kernel)</text>
+
+  <text x="296" y="156" class="mono kv-key" fill="#89ddff">WM</text>
+  <text x="376" y="156" class="mono kv-sep">:</text>
+  <text x="392" y="156" class="mono kv-val">Niri (Wayland · Scrollable Tiling)</text>
+
+  <text x="296" y="176" class="mono kv-key" fill="#9ece6a">Shell</text>
+  <text x="376" y="176" class="mono kv-sep">:</text>
+  <text x="392" y="176" class="mono kv-val">Zsh · Alacritty</text>
+
+  <text x="296" y="196" class="mono kv-key" fill="#b9f27c">Editor</text>
+  <text x="376" y="196" class="mono kv-sep">:</text>
+  <text x="392" y="196" class="mono kv-val">Neovim (Lua · nvim-config-tidy)</text>
+
+  <text x="296" y="216" class="mono kv-key" fill="#e0af68">Theme</text>
+  <text x="376" y="216" class="mono kv-sep">:</text>
+  <text x="392" y="216" class="mono kv-val">Tokyo Night</text>
+
+  <text x="296" y="236" class="mono kv-key" fill="#ff9e64">Stack</text>
+  <text x="376" y="236" class="mono kv-sep">:</text>
+  <text x="392" y="236" class="mono kv-val">C / C++ · Python · Lua · Rust · STM32</text>
+
+  <text x="296" y="256" class="mono kv-key" fill="#f7768e">Creative</text>
+  <text x="376" y="256" class="mono kv-sep">:</text>
+  <text x="392" y="256" class="mono kv-val">Blender 3D · DaVinci Resolve</text>
+
+  <text x="296" y="276" class="mono kv-key" fill="#bb9af7">Gaming</text>
+  <text x="376" y="276" class="mono kv-sep">:</text>
+  <text x="392" y="276" class="mono kv-val">Linux Gamer (Proton / Lutris · WuWa)</text>
+
+  <text x="296" y="296" class="mono kv-key" fill="#7aa2f7">Rig</text>
+  <text x="376" y="296" class="mono kv-sep">:</text>
+  <text x="392" y="296" class="mono kv-val">Ryzen 9 8945HX · RTX 5060 Laptop</text>
+
+  <text x="296" y="316" class="mono kv-key" fill="#2ac3de">Blog</text>
+  <text x="376" y="316" class="mono kv-sep">:</text>
+  <text x="392" y="316" class="mono kv-val">namddg667.top</text>
+
+  <!-- 16-color Tokyo Night palette dots -->
+  <circle cx="301" cy="342" r="5" fill="#32344a"/>
+  <circle cx="321" cy="342" r="5" fill="#9699a8"/>
+  <circle cx="341" cy="342" r="5" fill="#449dab"/>
+  <circle cx="361" cy="342" r="5" fill="#ad8ee6"/>
+  <circle cx="381" cy="342" r="5" fill="#7aa2f7"/>
+  <circle cx="401" cy="342" r="5" fill="#e0af68"/>
+  <circle cx="421" cy="342" r="5" fill="#9ece6a"/>
+  <circle cx="441" cy="342" r="5" fill="#f7768e"/>
+
+  <circle cx="301" cy="358" r="5" fill="#444b6a"/>
+  <circle cx="321" cy="358" r="5" fill="#acb0d0"/>
+  <circle cx="341" cy="358" r="5" fill="#0db9d7"/>
+  <circle cx="361" cy="358" r="5" fill="#bb9af7"/>
+  <circle cx="381" cy="358" r="5" fill="#7da6ff"/>
+  <circle cx="401" cy="358" r="5" fill="#ff9e64"/>
+  <circle cx="421" cy="358" r="5" fill="#b9f27c"/>
+  <circle cx="441" cy="358" r="5" fill="#ff7a93"/>
+
+  <!-- Bottom gradient rule -->
+  <rect x="296" y="376" width="552" height="1.5" rx="0.75" fill="url(#rule-grad)"/>
+</svg>
