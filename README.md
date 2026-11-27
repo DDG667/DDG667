@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=640&height=42&lines=CPlus%40CPlusArch%3A~%24+whoami;Arch+Linux+%2B+Niri+%2B+Neovim+%2B+Tokyo+Night;Linux+Gamer+%C2%B7+C%2FC%2B%2B+%C2%B7+Python+%C2%B7+Lua+%C2%B7+Blender" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=640&height=42&lines=CPlus%40CPlusArch%3A~%24+whoami;Linux+Ricing+Enthusiast+%C2%B7+Arch+%2B+Niri+%2B+Tokyo+Night;Linux+Gamer+%C2%B7+Neovim+%C2%B7+C%2FC%2B%2B+%C2%B7+Python+%C2%B7+Lua+%C2%B7+Blender" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -7,14 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://namddg667.top">
-    <img src="https://img.shields.io/badge/Blog-namddg667.top-7aa2f7?style=for-the-badge&logo=astro&logoColor=c0caf5&labelColor=1a1b26" alt="Blog" />
-  </a>
-  <a href="https://github.com/DDG667/nvim-config-tidy">
-    <img src="https://img.shields.io/badge/Neovim-nvim--config--tidy-9ece6a?style=for-the-badge&logo=neovim&logoColor=9ece6a&labelColor=1a1b26" alt="Neovim Config" />
-  </a>
-  <img src="https://img.shields.io/badge/Arch_Linux-Niri_Wayland-7dcfff?style=for-the-badge&logo=archlinux&logoColor=7dcfff&labelColor=1a1b26" alt="Arch Linux + Niri" />
-  <img src="https://img.shields.io/badge/Linux_Gamer-Proton_%2F_Lutris-bb9af7?style=for-the-badge&logo=linux&logoColor=bb9af7&labelColor=1a1b26" alt="Linux Gamer" />
+  <code>// Rice is life — forever tweaking Arch, Niri, Neovim &amp; Tokyo Night.</code>
+  <br />
+  <a href="https://namddg667.top"><code>blog</code></a> ·
+  <a href="https://github.com/DDG667/nvim-config-tidy"><code>nvim</code></a> ·
+  <a href="https://github.com/DDG667?tab=repositories"><code>repos</code></a>
 </p>
 
 ---
