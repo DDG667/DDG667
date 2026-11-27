@@ -10,7 +10,7 @@
   <code>// Rice is life — forever tweaking Arch, Niri, Neovim &amp; Tokyo Night.</code>
   <br />
   <a href="https://namddg667.top"><code>blog</code></a> ·
-  <a href="https://github.com/DDG667/nvim-config-tidy"><code>nvim</code></a> ·
+  <a href="https://github.com/DDG667/dotfiles"><code>dotfiles</code></a> ·
   <a href="https://github.com/DDG667?tab=repositories"><code>repos</code></a>
 </p>
 
