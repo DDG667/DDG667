@@ -31,16 +31,6 @@
 
 ---
 
-### ❯ Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- [Arch Linux 安装并破解 DaVinci Resolve Studio 21.1.1](https://namddg667.top/2026/10/08/Davinci-Resolve-Studio-Linux-%E5%AE%89%E8%A3%85%E5%B9%B6%E7%A0%B4%E8%A7%A3/) — `2026-10-08`
-- [Linux连接JLU吉林大学有线网](https://namddg667.top/2026/09/12/Linux%E8%BF%9E%E6%8E%A5JLU%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E6%9C%89%E7%BA%BF%E7%BD%91/) — `2026-09-12`
-- [萌狐云服务器搭建博客命令整合](https://namddg667.top/2026/08/14/%E5%93%86%E8%90%8C%E7%8B%90%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%90%AD%E5%BB%BA%E5%8D%9A%E5%AE%A2/) — `2026-08-14`
-<!-- BLOG-POST-LIST:END -->
-
----
-
 ### ❯ Telemetry
 
 <p align="center">
