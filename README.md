@@ -32,7 +32,7 @@
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=DDG667&hide_rank=true&show_icons=true&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&v=2" alt="DDG667 GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DDG667&layout=compact&exclude_repo=ddg667.github.io&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&text_color=c0caf5&v=2" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DDG667&layout=compact&exclude_repo=ddg667.github.io&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&text_color=c0caf5&v=3" alt="Top Languages" />
 </p>
 
 ---
