@@ -22,7 +22,7 @@
 |---|---|---|
 | [**SnapFlow (`轻截`)**](https://github.com/DDG667/SnapFlow) | Material 3 Monet Android 11+ screenshot suite (Kotlin + Rust JNI) | [Releases](https://github.com/DDG667/SnapFlow/releases/latest) |
 | [**End of Wandering**](https://github.com/DDG667/end-of-wandering) | Real-time WebGL2 / Three.js Black Shores 3D recreation | [Live Demo](https://end-of-wandering.namddg667.top/) |
-| [**world.execute(me);**](https://github.com/DDG667/world-execute-me-mv) | Real-time Three.js / WebGL2 mathematical music film | [v2.0.0](https://github.com/DDG667/world-execute-me-mv/releases/tag/v2.0.0) |
+| [**world.execute(me);**](https://github.com/DDG667/world-execute-me-mv) | Real-time Three.js / WebGL2 mathematical music film | [Live Demo](https://world-execute-me.namddg667.top/) · [v2.0.0](https://github.com/DDG667/world-execute-me-mv/releases/tag/v2.0.0) |
 | [**dotfiles**](https://github.com/DDG667/dotfiles) | Arch Linux + Niri (Wayland) + Tokyo Night desktop dotfiles | [Repo](https://github.com/DDG667/dotfiles) |
 | [**ddg667.github.io**](https://github.com/DDG667/ddg667.github.io) | Personal blog powered by Astro | [namddg667.top](https://namddg667.top) |
 
