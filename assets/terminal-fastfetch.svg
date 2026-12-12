@@ -239,7 +239,7 @@
   <g class="row r4">
     <text x="296" y="196" class="mono kv-key" fill="#b9f27c">Editor</text>
     <text x="376" y="196" class="mono kv-sep">:</text>
-    <text x="392" y="196" class="mono kv-val">Neovim (Lua · nvim-config-tidy)</text>
+    <text x="392" y="196" class="mono kv-val">Neovim (Lua · dotfiles)</text>
   </g>
 
   <g class="row r5">
@@ -251,7 +251,7 @@
   <g class="row r6">
     <text x="296" y="236" class="mono kv-key" fill="#ff9e64">Stack</text>
     <text x="376" y="236" class="mono kv-sep">:</text>
-    <text x="392" y="236" class="mono kv-val">C / C++ · Python · Lua · Rust · STM32</text>
+    <text x="392" y="236" class="mono kv-val">C / C++ · Python · Kotlin · Rust · TS · Lua</text>
   </g>
 
   <g class="row r7">

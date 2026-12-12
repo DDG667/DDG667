@@ -16,13 +16,25 @@
 
 ---
 
+### ❯ Featured Projects
+
+| Project | Description | Links |
+|---|---|---|
+| [**SnapFlow (`轻截`)**](https://github.com/DDG667/SnapFlow) | Material 3 Monet Android 11+ screenshot suite (Kotlin + Rust JNI) | [Releases](https://github.com/DDG667/SnapFlow/releases/latest) |
+| [**End of Wandering**](https://github.com/DDG667/end-of-wandering) | Real-time WebGL2 / Three.js Black Shores 3D recreation | [Live Demo](https://end-of-wandering.namddg667.top/) |
+| [**world.execute(me);**](https://github.com/DDG667/world-execute-me-mv) | Real-time Three.js / WebGL2 mathematical music film | [v2.0.0](https://github.com/DDG667/world-execute-me-mv/releases/tag/v2.0.0) |
+| [**dotfiles**](https://github.com/DDG667/dotfiles) | Arch Linux + Niri (Wayland) + Tokyo Night desktop dotfiles | [Repo](https://github.com/DDG667/dotfiles) |
+| [**ddg667.github.io**](https://github.com/DDG667/ddg667.github.io) | Personal blog powered by Astro | [namddg667.top](https://namddg667.top) |
+
+---
+
 ### ❯ Toolbox
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Clua%2Crust%2Cbash%2Cgit%2Ccmake%2Cblender&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Clua%2Crust%2Cbash%2Cgit%2Ccmake%2Cblender&theme=light" />
-    <img src="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Clua%2Crust%2Cbash%2Cgit%2Ccmake%2Cblender&theme=dark" alt="Toolbox" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Ckotlin%2Candroid%2Cts%2Cthreejs%2Crust%2Clua%2Cbash%2Cgit%2Ccmake%2Cblender&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Ckotlin%2Candroid%2Cts%2Cthreejs%2Crust%2Clua%2Cbash%2Cgit%2Ccmake%2Cblender&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=arch%2Clinux%2Cneovim%2Cc%2Ccpp%2Cpy%2Ckotlin%2Candroid%2Cts%2Cthreejs%2Crust%2Clua%2Cbash%2Cgit%2Ccmake%2Cblender&perline=8&theme=dark" alt="Toolbox" />
   </picture>
 </p>
 
