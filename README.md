@@ -20,7 +20,11 @@
 
 | Project | Description | Links |
 |---|---|---|
-| [**SnapFlow (`轻截`)**](https://github.com/DDG667/SnapFlow) | Material 3 Monet Android 11+ screenshot suite (Kotlin + Rust JNI) | [Releases](https://github.com/DDG667/SnapFlow/releases/latest) |
+| [**hakimi-pet**](https://github.com/DDG667/hakimi-pet) | Lightweight cross-platform desktop pet in native Rust (Wayland/Niri, Win32 & Android) with Tokyo Night M3 UI | [v0.6.2](https://github.com/DDG667/hakimi-pet/releases/tag/v0.6.2) |
+| [**waylens**](https://github.com/DDG667/waylens) | Native Wayland / Niri screen translator in Rust + GTK4 with local PP-OCR, click-through overlay & VLM | [Repo](https://github.com/DDG667/waylens) |
+| [**SnapFlow (`轻截`)**](https://github.com/DDG667/SnapFlow) | Material 3 Monet Android 11+ screenshot suite (Kotlin + Rust JNI) | [v2.4.0](https://github.com/DDG667/SnapFlow/releases/tag/v2.4.0) · [Releases](https://github.com/DDG667/SnapFlow/releases/latest) |
+| [**ds-safe-trainer**](https://github.com/DDG667/ds-safe-trainer) | Anti-crash trainer for *Death Stranding Director's Cut* on Linux / Steam Proton (PyQt6 + Wine backend) | [Repo](https://github.com/DDG667/ds-safe-trainer) |
+| [**linuxqq-chat-exporter**](https://github.com/DDG667/linuxqq-chat-exporter) | Zero-dependency Python CLI to decrypt & export LinuxQQ (NTQQ) SQLCipher chat history to TXT/JSON/HTML | [Repo](https://github.com/DDG667/linuxqq-chat-exporter) |
 | [**End of Wandering**](https://github.com/DDG667/end-of-wandering) | Real-time WebGL2 / Three.js Black Shores 3D recreation | [Live Demo](https://end-of-wandering.namddg667.top/) |
 | [**world.execute(me);**](https://github.com/DDG667/world-execute-me-mv) | Real-time Three.js / WebGL2 mathematical music film | [Live Demo](https://world-execute-me.namddg667.top/) · [v2.0.0](https://github.com/DDG667/world-execute-me-mv/releases/tag/v2.0.0) |
 | [**dotfiles**](https://github.com/DDG667/dotfiles) | Arch Linux + Niri (Wayland) + Tokyo Night desktop dotfiles | [Repo](https://github.com/DDG667/dotfiles) |
